@@ -21,4 +21,4 @@ Your answer: withTax(200) printed 220 because console.log only shows a value on 
 
 ## Q2. Why did `addPoints` crash with `const`, and why does `let` fix it? For your three B1 variables, why is `cupsSold` a `let` but `shopName` a `const`?
 
-Your answer: addPoimts crashed with const because const can never be changed once it is created, and the code was trying to change the total to a new value. changing it to let fixed because let is made for values that can be updated. This is the same reason in cupsSold is a let, because the number of cups sold will keep increasing. while ShopName is a const because the name of the shop stays the same.
+Your answer: addPoints crashed with const because const can never be changed once it is created, and the code was trying to change the total to a new value. changing it to let fixed because let is made for values that can be updated. This is the same reason in cupsSold is a let, because the number of cups sold will keep increasing. while ShopName is a const because the name of the shop stays the same.
